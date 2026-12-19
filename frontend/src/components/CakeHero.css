@@ -1,0 +1,271 @@
+.cake-hero {
+  position: relative;
+  width: 100%;
+  min-height: 600px;
+  height: 100vh;
+  max-height: 850px;
+  overflow: hidden;
+
+  border-radius: 0 0 24px 24px;
+
+  background: var(--oscurito);
+  color: white;
+}
+
+/* IMAGEN */
+
+.cake-hero__image {
+  position: absolute;
+  inset: 0;
+
+  background-image: url("/images/cake-hero.jpg");
+  background-size: cover;
+  background-position: center;
+
+  transform: scale(1.02);
+}
+
+/* OVERLAY */
+
+.cake-hero__overlay {
+  position: absolute;
+  inset: 0;
+
+  background:
+    radial-gradient(
+      circle at 75% 50%,
+      hsla(333, 91%, 51%, 0.16),
+      transparent 32%
+    ),
+    linear-gradient(
+      90deg,
+      rgba(2, 7, 20, 0.98) 0%,
+      rgba(2, 7, 20, 0.88) 32%,
+      rgba(2, 7, 20, 0.45) 65%,
+      rgba(2, 7, 20, 0.70) 100%
+    );
+
+  z-index: 1;
+}
+
+/* CONTENIDO */
+
+.cake-hero__content {
+  position: relative;
+  z-index: 2;
+
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  padding-left: clamp(30px, 6vw, 80px);
+  padding-right: 40px;
+
+  max-width: 850px;
+}
+
+/* RATING */
+
+.cake-hero__rating {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  margin-bottom: 42px;
+
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.stars {
+  color: var(--secondary);
+  letter-spacing: 2px;
+}
+
+.reviews {
+  color: rgba(255,255,255,.7);
+}
+
+/* TITULO */
+
+.cake-hero__title {
+  margin: 0;
+
+  display: flex;
+  flex-direction: column;
+
+  font-family: var(--font-heading);
+
+  font-size: clamp(54px, 6.1vw, 88px);
+  line-height: .88;
+
+  letter-spacing: -4px;
+
+  font-weight: 900;
+}
+
+.cake-hero__title .outline {
+  color: transparent;
+
+  -webkit-text-stroke: 2px rgba(255,255,255,.9);
+
+  margin-bottom: 12px;
+}
+
+.cake-hero__title .solid {
+  color: white;
+
+  text-shadow:
+    0 0 35px rgba(245, 26, 117, .08);
+}
+
+/* DESCRIPTION */
+
+.cake-hero__description {
+  max-width: 610px;
+
+  margin: 30px 0 0;
+
+  color: rgba(255,255,255,.72);
+
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+/* BOTONES */
+
+.cake-hero__actions {
+  display: flex;
+  align-items: center;
+  gap: 38px;
+
+  margin-top: 42px;
+}
+
+.cake-hero__button {
+  border: none;
+
+  background: var(--primary);
+  color: var(--primary-foreground);
+
+  padding: 15px 27px;
+
+  min-width: 275px;
+  height: 48px;
+
+  border-radius: 999px;
+
+  font-size: 13px;
+  font-weight: 900;
+
+  letter-spacing: .4px;
+
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+
+  box-shadow:
+    0 10px 35px hsla(333, 91%, 51%, .25);
+
+  transition: .25s ease;
+}
+
+.cake-hero__button:hover {
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 14px 45px hsla(333, 91%, 51%, .4);
+
+  filter: brightness(1.08);
+}
+
+.cake-hero__button span {
+  font-size: 22px;
+}
+
+/* LINK */
+
+.cake-hero__link {
+  border: none;
+  border-bottom: 1px solid rgba(255,255,255,.4);
+
+  background: transparent;
+
+  color: rgba(255,255,255,.7);
+
+  padding: 4px 0;
+
+  font-size: 12px;
+  letter-spacing: 2px;
+
+  cursor: pointer;
+
+  transition: .25s ease;
+}
+
+.cake-hero__link:hover {
+  color: var(--secondary);
+  border-color: var(--secondary);
+}
+
+/* CIRCULO */
+
+.cake-hero__circle {
+  position: absolute;
+
+  z-index: 3;
+
+  right: 55px;
+  bottom: 40px;
+
+  width: 125px;
+  height: 125px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cake-hero__circle svg {
+  position: absolute;
+
+  width: 100%;
+  height: 100%;
+
+  animation: rotateCircle 20s linear infinite;
+}
+
+.cake-hero__circle text {
+  fill: var(--secondary);
+
+  font-size: 8.5px;
+  font-weight: 700;
+
+  letter-spacing: 3px;
+}
+
+.circle-center {
+  width: 35px;
+  height: 35px;
+
+  border: 1px solid var(--secondary);
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: var(--secondary);
+}
+
+@keyframes rotateCircle {
+  to {
+    transform: rotate(360deg);
+  }
+}

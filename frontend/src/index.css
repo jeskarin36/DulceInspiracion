@@ -1,0 +1,743 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+
+/* ============================================================
+   VARIABLES DE MARCA
+============================================================ */
+
+:root {
+
+
+
+
+
+
+
+--MoradoFondo: #5C1056;
+--LilaCentro: #E3BBEA;
+--VerdeTurquesa: #23B3A6 ;
+--RosaMagenta: #E63B8B; 
+--Dorado: #E8C372;
+
+
+  /* ----------------------------------------------------------
+     TIPOGRAFÍA
+  ---------------------------------------------------------- */
+
+  --font-heading: "Jost", Arial, sans-serif;
+  --font-body: "Jost", Arial, sans-serif;
+
+  /* ----------------------------------------------------------
+     COLORES PRINCIPALES
+  ---------------------------------------------------------- */
+
+  --primary: hsl(333 91% 51%);
+  --primary-foreground: hsl(0 0% 100%);
+
+  --secondary: hsl(174 75% 45%);
+  --secondary-foreground: hsl(0 0% 100%);
+
+  --marrocito:#3A2418;
+  /* ----------------------------------------------------------
+     FONDOS
+  ---------------------------------------------------------- */
+
+  --cream: #FBF7F0;
+  --cream-light: #FFFDF8;
+  --cream-soft: #F8F3EC;
+  --cream-dark: #F4EBDD;
+
+  /* ----------------------------------------------------------
+     TEXTOS
+  ---------------------------------------------------------- */
+
+  --brown: #3E2921;
+  --brown-soft: #806C61;
+  --brown-muted: #9A8579;
+
+  /* ----------------------------------------------------------
+     ROSAS SUAVES
+  ---------------------------------------------------------- */
+
+  --pink-soft: #FCE1EB;
+  --pink-light: #FFF1F6;
+  --pink-border: #F1D0DD;
+
+  /* ----------------------------------------------------------
+     TURQUESA SUAVE
+  ---------------------------------------------------------- */
+
+  --teal-soft: #DDF4F1;
+  --teal-light: #EFFAF8;
+  --teal-border: #D0EAE6;
+
+  /* ----------------------------------------------------------
+     ESTADOS
+  ---------------------------------------------------------- */
+
+  --success: #16AFA4;
+  --danger: #D35468;
+  --warning: #E9A52B;
+
+  /* ----------------------------------------------------------
+     SISTEMA
+  ---------------------------------------------------------- */
+
+  --background: 39 38% 97%;
+  --foreground: 18 26% 18%;
+
+  --card: 40 100% 99%;
+  --card-foreground: 18 26% 18%;
+
+  --popover: 40 100% 99%;
+  --popover-foreground: 18 26% 18%;
+
+  --muted: 36 20% 94%;
+  --muted-foreground: 24 15% 48%;
+
+  --accent: 174 75% 45%;
+  --accent-foreground: 0 0% 100%;
+
+  --destructive: 351 58% 58%;
+  --destructive-foreground: 0 0% 100%;
+
+  --border: 28 22% 87%;
+  --input: 28 22% 87%;
+  --ring: 333 91% 51%;
+
+  /* ----------------------------------------------------------
+     CHARTS
+  ---------------------------------------------------------- */
+
+  --chart-1: 333 91% 51%;
+  --chart-2: 174 75% 45%;
+  --chart-3: 28 65% 55%;
+  --chart-4: 340 55% 65%;
+  --chart-5: 170 40% 55%;
+
+  /* ----------------------------------------------------------
+     RADIOS
+  ---------------------------------------------------------- */
+
+  --radius: 0.75rem;
+
+  /* ----------------------------------------------------------
+     SIDEBAR
+  ---------------------------------------------------------- */
+
+  --sidebar: 40 100% 99%;
+  --sidebar-foreground: 18 26% 18%;
+
+  --sidebar-primary: 333 91% 51%;
+  --sidebar-primary-foreground: 0 0% 100%;
+
+  --sidebar-accent: 174 75% 45%;
+  --sidebar-accent-foreground: 0 0% 100%;
+
+  --sidebar-border: 28 22% 87%;
+  --sidebar-ring: 333 91% 51%;
+
+  /* ----------------------------------------------------------
+     FUENTES BASE
+  ---------------------------------------------------------- */
+
+  --sans: "Jost", Arial, sans-serif;
+  --heading: "Jost", Arial, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font-family: var(--font-body);
+
+  color: var(--brown);
+  background: var(--cream);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Tipografia uniforme para textos de lectura en todas las vistas. */
+p {
+  font-family: "Jost", Arial, sans-serif !important;
+  font-weight: 400 !important;
+}
+
+
+/* ============================================================
+   TAILWIND THEME
+============================================================ */
+
+@theme inline {
+  --font-heading: "Jost", Arial, sans-serif;
+  --font-sans: "Jost", Arial, sans-serif;
+  --font-serif: "Jost", Arial, sans-serif;
+
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+
+  --color-popover: hsl(var(--popover));
+  --color-popover-foreground: hsl(var(--popover-foreground));
+
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+
+  --color-destructive: hsl(var(--destructive));
+  --color-destructive-foreground: hsl(var(--destructive-foreground));
+
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+
+  --color-chart-1: hsl(var(--chart-1));
+  --color-chart-2: hsl(var(--chart-2));
+  --color-chart-3: hsl(var(--chart-3));
+  --color-chart-4: hsl(var(--chart-4));
+  --color-chart-5: hsl(var(--chart-5));
+
+  --color-sidebar: hsl(var(--sidebar));
+  --color-sidebar-foreground: hsl(var(--sidebar-foreground));
+
+  --color-sidebar-primary: hsl(var(--sidebar-primary));
+  --color-sidebar-primary-foreground: hsl(var(--sidebar-primary-foreground));
+
+  --color-sidebar-accent: hsl(var(--sidebar-accent));
+  --color-sidebar-accent-foreground: hsl(var(--sidebar-accent-foreground));
+
+  --color-sidebar-border: hsl(var(--sidebar-border));
+  --color-sidebar-ring: hsl(var(--sidebar-ring));
+
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.35);
+  --radius-2xl: calc(var(--radius) * 1.7);
+  --radius-3xl: calc(var(--radius) * 2.1);
+}
+
+
+/* ============================================================
+   RESET / BASE
+============================================================ */
+
+* {
+  box-sizing: border-box;
+  border-color: hsl(var(--border));
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+
+  background: var(--cream);
+  color: var(--brown);
+
+  font-family: var(--font-body);
+}
+
+#root {
+  width: 100%;
+  min-height: 100dvh;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* ============================================================
+   TIPOGRAFÍA
+============================================================ */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+
+  font-family: var(--font-heading) !important;
+  font-weight: 600;
+
+  letter-spacing: -0.025em;
+  
+}
+
+p {
+  margin: 0;
+}
+
+p,
+span,
+a,
+button,
+input,
+textarea,
+select {
+  font-family: var(--font-body);
+}
+
+
+/* ============================================================
+   UTILIDADES DE FUENTES
+============================================================ */
+
+.font-heading {
+  font-family: var(--font-heading);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+
+/* ============================================================
+   LINKS
+============================================================ */
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+
+/* ============================================================
+   BUTTONS
+============================================================ */
+
+button {
+  cursor: pointer;
+  font-family: var(--font-body);
+}
+
+
+/* ============================================================
+   INPUTS
+============================================================ */
+
+input,
+textarea,
+select {
+  font-family: var(--font-body);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #A18D81;
+}
+
+
+/* ============================================================
+   IMÁGENES
+============================================================ */
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+
+/* ============================================================
+   SELECCIÓN
+============================================================ */
+
+::selection {
+  background: var(--primary);
+  color: #ffffff;
+}
+
+
+/* ============================================================
+   SCROLLBAR
+============================================================ */
+
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--cream);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D8C9BE;
+  border-radius: 999px;
+  border: 2px solid var(--cream);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--secondary);
+}
+
+
+/* Firefox */
+
+html {
+  scrollbar-color: #D8C9BE var(--cream);
+  scrollbar-width: thin;
+}
+
+
+/* ============================================================
+   CÓDIGO
+============================================================ */
+
+code,
+.counter {
+  font-family: var(--mono);
+  display: inline-flex;
+  border-radius: 4px;
+}
+
+code {
+  padding: 4px 8px;
+
+  background: #F4F0E9;
+
+  font-size: 14px;
+  line-height: 135%;
+}
+
+
+/* ============================================================
+   WAVES
+============================================================ */
+
+.wavy {
+  clip-path: shape(
+    from 0 100%,
+    vline to 25px,
+    curve to 1.24% 22px with 0.83% 23px,
+    smooth to 2.07% 24.5px,
+    smooth to 2.89% 16.5px,
+    smooth to 3.72% 25px,
+    smooth to 4.55% 38.5px,
+    smooth to 5.37% 37px,
+    smooth to 6.2% 36px,
+    smooth to 7.02% 25.5px,
+    smooth to 7.85% 22px,
+    smooth to 8.68% 33px,
+    smooth to 9.5% 34.5px,
+    smooth to 10.33% 18px,
+    smooth to 11.16% 16.5px,
+    smooth to 11.98% 33px,
+    smooth to 12.81% 23.5px,
+    smooth to 13.64% 17.5px,
+    smooth to 14.46% 19px,
+    smooth to 15.29% 17px,
+    smooth to 16.12% 27px,
+    smooth to 16.94% 22px,
+    smooth to 17.77% 9.5px,
+    smooth to 18.6% 14px,
+    smooth to 19.42% 17px,
+    smooth to 20.25% 16.5px,
+    smooth to 21.07% 28px,
+    smooth to 21.9% 30.5px,
+    smooth to 22.73% 20px,
+    smooth to 23.55% 27px,
+    smooth to 24.38% 39px,
+    smooth to 25.21% 18.5px,
+    smooth to 26.03% 3px,
+    smooth to 26.86% 13.5px,
+    smooth to 27.69% 30.5px,
+    smooth to 28.51% 31px,
+    smooth to 29.34% 18px,
+    smooth to 30.17% 17px,
+    smooth to 30.99% 26.5px,
+    smooth to 31.82% 26px,
+    smooth to 32.64% 12px,
+    smooth to 33.47% 24.5px,
+    smooth to 34.3% 42px,
+    smooth to 35.12% 29.5px,
+    smooth to 35.95% 23px,
+    smooth to 36.78% 17px,
+    smooth to 37.6% 11px,
+    smooth to 38.43% 8px,
+    smooth to 39.26% 8px,
+    smooth to 40.08% 16.5px,
+    smooth to 40.91% 20px,
+    smooth to 41.74% 18px,
+    smooth to 42.56% 20.5px,
+    smooth to 43.39% 21.5px,
+    smooth to 44.21% 20.5px,
+    smooth to 45.04% 13.5px,
+    smooth to 45.87% 23.5px,
+    smooth to 46.69% 38px,
+    smooth to 47.52% 31px,
+    smooth to 48.35% 22.5px,
+    smooth to 49.17% 19.5px,
+    smooth to 50% 29px,
+    smooth to 50.83% 20.5px,
+    smooth to 51.65% 19px,
+    smooth to 52.48% 41px,
+    smooth to 53.31% 41px,
+    smooth to 54.13% 28.5px,
+    smooth to 54.96% 21.5px,
+    smooth to 55.79% 18.5px,
+    smooth to 56.61% 16px,
+    smooth to 57.44% 30.5px,
+    smooth to 58.26% 29.5px,
+    smooth to 59.09% 25.5px,
+    smooth to 59.92% 25px,
+    smooth to 60.74% 10.5px,
+    smooth to 61.57% 22px,
+    smooth to 62.4% 19px,
+    smooth to 63.22% 10.5px,
+    smooth to 64.05% 31.5px,
+    smooth to 64.88% 47px,
+    smooth to 65.7% 40.5px,
+    smooth to 66.53% 27.5px,
+    smooth to 67.36% 24px,
+    smooth to 68.18% 25.5px,
+    smooth to 69.01% 18px,
+    smooth to 69.83% 19px,
+    smooth to 70.66% 19px,
+    smooth to 71.49% 15px,
+    smooth to 72.31% 24px,
+    smooth to 73.14% 16px,
+    smooth to 73.97% 17px,
+    smooth to 74.79% 27px,
+    smooth to 75.62% 28px,
+    smooth to 76.45% 32px,
+    smooth to 77.27% 39px,
+    smooth to 78.1% 47.5px,
+    smooth to 78.93% 45.5px,
+    smooth to 79.75% 35.5px,
+    smooth to 80.58% 35.5px,
+    smooth to 81.4% 32.5px,
+    smooth to 82.23% 23.5px,
+    smooth to 83.06% 13.5px,
+    smooth to 83.88% 6.5px,
+    smooth to 84.71% 20px,
+    smooth to 85.54% 20.5px,
+    smooth to 86.36% 26px,
+    smooth to 87.19% 28px,
+    smooth to 88.02% 19px,
+    smooth to 88.84% 21.5px,
+    smooth to 89.67% 32.5px,
+    smooth to 90.5% 24px,
+    smooth to 91.32% 13.5px,
+    smooth to 92.15% 26.5px,
+    smooth to 92.98% 24px,
+    smooth to 93.8% 21px,
+    smooth to 94.63% 16px,
+    smooth to 95.45% 27.5px,
+    smooth to 96.28% 29.5px,
+    smooth to 97.11% 30.5px,
+    smooth to 97.93% 29.5px,
+    smooth to 98.76% 11px,
+    smooth to 100% 25px,
+    vline to 100%,
+    hline to 0
+  );
+}
+
+
+.wavy2 {
+  clip-path: shape(
+    from 0 0,
+    vline to calc(100% - 25px),
+    curve to 2.17% calc(100% - 31px) with 1.45% calc(100% - 40px),
+    smooth to 3.62% calc(100% - 26.5px),
+    smooth to 5.07% calc(100% - 36px),
+    smooth to 6.52% calc(100% - 41px),
+    smooth to 7.97% calc(100% - 26px),
+    smooth to 9.42% calc(100% - 18px),
+    smooth to 10.87% calc(100% - 30.5px),
+    smooth to 12.32% calc(100% - 21.5px),
+    smooth to 13.77% calc(100% - 22.5px),
+    smooth to 15.22% calc(100% - 42.5px),
+    smooth to 16.67% calc(100% - 24px),
+    smooth to 18.12% calc(100% - 12.5px),
+    smooth to 19.57% calc(100% - 19px),
+    smooth to 21.01% calc(100% - 13.5px),
+    smooth to 22.46% calc(100% - 24.5px),
+    smooth to 23.91% calc(100% - 41.5px),
+    smooth to 25.36% calc(100% - 37.5px),
+    smooth to 26.81% calc(100% - 38px),
+    smooth to 28.26% calc(100% - 24px),
+    smooth to 29.71% calc(100% - 16.5px),
+    smooth to 31.16% calc(100% - 31.5px),
+    smooth to 32.61% calc(100% - 25.5px),
+    smooth to 34.06% calc(100% - 18.5px),
+    smooth to 35.51% calc(100% - 9px),
+    smooth to 36.96% calc(100% - 12px),
+    smooth to 38.41% calc(100% - 32.5px),
+    smooth to 39.86% calc(100% - 29px),
+    smooth to 41.3% calc(100% - 12.5px),
+    smooth to 42.75% calc(100% - 22px),
+    smooth to 44.2% calc(100% - 38.5px),
+    smooth to 45.65% calc(100% - 23.5px),
+    smooth to 47.1% calc(100% - 20px),
+    smooth to 48.55% calc(100% - 36.5px),
+    smooth to 50% calc(100% - 21px),
+    smooth to 51.45% calc(100% - 8px),
+    smooth to 52.9% calc(100% - 26px),
+    smooth to 54.35% calc(100% - 45.5px),
+    smooth to 55.8% calc(100% - 38.5px),
+    smooth to 57.25% calc(100% - 19.5px),
+    smooth to 58.7% calc(100% - 11.5px),
+    smooth to 60.14% calc(100% - 11.5px),
+    smooth to 61.59% calc(100% - 19px),
+    smooth to 63.04% calc(100% - 15.5px),
+    smooth to 64.49% calc(100% - 10.5px),
+    smooth to 65.94% calc(100% - 31px),
+    smooth to 67.39% calc(100% - 40px),
+    smooth to 68.84% calc(100% - 19px),
+    smooth to 70.29% calc(100% - 23px),
+    smooth to 71.74% calc(100% - 30.5px),
+    smooth to 73.19% calc(100% - 32.5px),
+    smooth to 74.64% calc(100% - 39px),
+    smooth to 76.09% calc(100% - 35px),
+    smooth to 77.54% calc(100% - 22.5px),
+    smooth to 78.99% calc(100% - 7px),
+    smooth to 80.43% calc(100% - 10.5px),
+    smooth to 81.88% calc(100% - 13.5px),
+    smooth to 83.33% calc(100% - 11px),
+    smooth to 84.78% calc(100% - 24px),
+    smooth to 86.23% calc(100% - 34.5px),
+    smooth to 87.68% calc(100% - 36px),
+    smooth to 89.13% calc(100% - 29px),
+    smooth to 90.58% calc(100% - 12.5px),
+    smooth to 92.03% calc(100% - 23px),
+    smooth to 93.48% calc(100% - 20.5px),
+    smooth to 94.93% calc(100% - 24.5px),
+    smooth to 96.38% calc(100% - 42.5px),
+    smooth to 97.83% calc(100% - 38px),
+    smooth to 100% calc(100% - 25px),
+    vline to 0,
+    hline to 0
+  );
+}
+
+
+/* ============================================================
+   MASKS
+============================================================ */
+
+.box {
+  mask:
+    radial-gradient(
+      27.01px at 50% calc(100% - 37.1px),
+      #000 99%,
+      #0000 101%
+    )
+    calc(50% - 28px)
+    0 /
+    56px
+    100%,
+
+    radial-gradient(
+      27.01px at 50% calc(100% + 23.1px),
+      #0000 99%,
+      #000 101%
+    )
+    50%
+    calc(100% - 14px) /
+    56px
+    100%
+    repeat-x;
+}
+
+.box2 {
+  mask:
+    radial-gradient(
+      27.01px at 50% 37.1px,
+      #000 99%,
+      #0000 101%
+    )
+    calc(50% - 28px)
+    0 /
+    56px
+    100%,
+
+    radial-gradient(
+      27.01px at 50% -23.1px,
+      #0000 99%,
+      #000 101%
+    )
+    50%
+    14px /
+    56px
+    100%
+    repeat-x;
+}
+
+
+/* ============================================================
+   TRANSICIONES
+============================================================ */
+
+button,
+a,
+input,
+textarea,
+select {
+  -webkit-tap-highlight-color: transparent;
+}
+
+
+/* ============================================================
+   RESPONSIVE
+============================================================ */
+
+@media (max-width: 1024px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 640px) {
+  body {
+    overflow-x: hidden;
+  }
+}
+
+
+/* ============================================================
+   ACCESIBILIDAD
+============================================================ */
+
+:focus-visible {
+  outline: 2px solid var(--secondary);
+  outline-offset: 3px;
+}
+
+
+/* ============================================================
+   REDUCE MOTION
+============================================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

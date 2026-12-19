@@ -1,0 +1,11 @@
+CREATE TABLE IF NOT EXISTS analytics_visitors (
+  visitor_id VARCHAR(80) PRIMARY KEY,
+  first_seen TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+  last_seen TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+CREATE TABLE IF NOT EXISTS analytics_whatsapp (
+  id BIGSERIAL PRIMARY KEY,
+  visitor_id VARCHAR(80),
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
